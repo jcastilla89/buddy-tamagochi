@@ -1,0 +1,9 @@
+{
+  "name": "buddy-tamagochi",
+  "version": "1.0.0",
+  "description": "Mochi — a virtual pet fed by coding achievements that evolves as you level up",
+  "author": {
+    "name": "Jaime"
+  },
+  "keywords": ["pet", "gamification", "tamagochi", "achievements", "mochi"]
+}
