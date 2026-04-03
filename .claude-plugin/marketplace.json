@@ -1,12 +1,14 @@
 {
-  "name": "buddy-tamagochi-local",
-  "description": "Local marketplace for Mochi Tamagotchi plugin",
+  "name": "buddy-tamagochi",
+  "description": "Mochi Tamagotchi — a virtual pet for Claude Code",
+  "owner": {
+    "name": "Jaime Castilla"
+  },
   "plugins": [
     {
       "name": "buddy-tamagochi",
-      "source": "./",
       "description": "Mochi — a virtual pet fed by coding achievements that evolves as you level up",
-      "version": "1.0.0"
+      "source": "./"
     }
   ]
 }
